@@ -832,6 +832,237 @@ details.tlane:not([open])>summary .tlh::after{transform:rotate(-90deg)}
 .btn .ic svg{width:100%;height:100%}
 .navdel{color:#ff9a80}
 .navdel:hover:not(:disabled){background:rgba(192,48,28,.25)!important;color:#ffb4a3!important}
+/* ===== v0.31: To-Do RoadMap, Trinity beside the tasks, Errands ===== */
+.todo{max-width:1120px}
+.roadbtn{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 14px 0 11px;border:0;border-radius:999px;background:var(--fill);color:var(--text2);font-size:13px;font-weight:600;transition:background-color .15s,color .15s}
+.roadbtn span{display:inline-flex;width:17px;height:17px}
+.roadbtn svg{width:100%;height:100%}
+.roadbtn:hover{color:var(--text);background:rgba(255,255,255,.1)}
+.roadbtn.on{background:rgba(255,155,36,.18);color:var(--gold);box-shadow:inset 0 0 0 1px rgba(255,155,36,.45)}
+.troad{margin:0 0 20px;padding:12px 16px 12px;border-radius:20px;background:rgba(18,14,11,.72);box-shadow:inset 0 0 0 1px var(--hair)}
+.troadh{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+.troadh .gap{flex:1}
+.troadic{display:inline-flex;width:18px;height:18px;color:var(--gold)}
+.troadic svg{width:100%;height:100%}
+.troadh h2{margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.troadl{list-style:none;margin:0;padding:0}
+.troadl li{position:relative;display:flex;gap:12px;padding:0 0 9px}
+.troadl li::before{content:"";position:absolute;left:5.25px;top:14px;bottom:-1px;width:1.5px;background:rgba(255,255,255,.12)}
+.troadl li.done::before{background:rgba(255,155,36,.55)}
+.troadl li:last-child{padding-bottom:0}
+.troadl li:last-child::before{display:none}
+.troaddot{position:relative;z-index:1;flex:none;width:12px;height:12px;margin-top:4px;border-radius:50%;background:#120d09;box-shadow:inset 0 0 0 1.5px var(--text3)}
+.troadl li.done .troaddot{background:var(--gold);box-shadow:none}
+.troadl li.now .troaddot{box-shadow:inset 0 0 0 2.5px var(--orange),0 0 0 4px rgba(255,155,36,.18)}
+.troadb{min-width:0;display:flex;flex-direction:column;gap:1px}
+.troadt{font-size:14px;line-height:20px;color:var(--text);overflow-wrap:anywhere}
+.troadl li.done .troadt{color:var(--text3);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.25)}
+.troadt em{font-style:normal;margin-left:8px;padding:1px 7px;border-radius:999px;background:rgba(255,155,36,.18);color:var(--gold);font-size:11px;font-weight:700;vertical-align:1px}
+.troads{font-size:12.5px;line-height:18px;color:var(--text3);overflow-wrap:anywhere}
+.troads .d{text-decoration:line-through}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px;align-items:start;margin:0 0 20px}
+.tgrid>.tlane{margin:0}
+.ttri{position:sticky;top:84px;padding:16px 14px 14px;border-radius:22px;background:linear-gradient(180deg,rgba(255,155,36,.11),rgba(18,14,11,.86) 55%);box-shadow:inset 0 0 0 1px rgba(255,155,36,.28);transition:box-shadow .3s}
+.ttri.full{box-shadow:inset 0 0 0 1.5px rgba(255,155,36,.65),0 0 44px -14px rgba(255,155,36,.65)}
+.ttrih{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 2px 4px}
+.ttrih h2{margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--gold)}
+.ttrih .meta{font-size:11px}
+.ttriart{width:150px;margin:4px auto 10px}
+.ttriart svg{display:block;width:100%;height:auto;overflow:visible}
+.ttriart .tf{fill:rgba(255,155,36,.05)}
+.ttriart .te{stroke:rgba(255,255,255,.16);stroke-width:2;stroke-linecap:round}
+.ttriart .te.on{stroke:var(--orange);filter:drop-shadow(0 0 4px rgba(255,155,36,.7))}
+.ttriart .tv{fill:#17110c;stroke:rgba(255,255,255,.32);stroke-width:1.6;transition:fill .2s}
+.ttriart .tv.on{fill:var(--orange);stroke:#ffd9a0}
+.ttriart .tvt{font:700 10px system-ui,-apple-system,sans-serif;fill:var(--text2);text-anchor:middle}
+.ttriart .tvt.on{fill:#0b0b0b}
+.ttriart .tc{font:400 21px var(--serif);fill:var(--text);text-anchor:middle}
+.ttril{display:flex;flex-direction:column;gap:6px}
+.ttrir{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 10px;border:0;border-radius:14px;background:rgba(255,255,255,.05);color:var(--text);text-align:left;text-decoration:none;font:inherit;transition:background-color .15s}
+.ttrir:hover{background:rgba(255,255,255,.09)}
+.ttrin{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:rgba(255,255,255,.08);color:var(--text2)}
+.ttrit{flex:1;min-width:0;font-size:14px;line-height:19px;overflow-wrap:anywhere}
+.ttrihr{flex:none;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--fill);color:var(--text3)}
+.ttrir.on{background:rgba(255,155,36,.16)}
+.ttrir.on .ttrin,.ttrir.on .ttrihr{background:var(--orange);color:#0b0b0b}
+.ttrir.empty .ttrit{color:var(--text3);font-style:italic}
+.ttrif{margin:10px 2px 0;font-size:12px;color:var(--text3)}
+.ttri.full .ttrif{color:var(--gold)}
+.terr{margin-top:34px}
+.erbox{border-radius:22px;background:rgba(18,14,11,.84);box-shadow:inset 0 0 0 1px var(--hair);padding:12px}
+.eradd{display:flex;flex-direction:column;gap:10px;padding:2px 2px 12px}
+.erchips{display:flex;gap:6px;flex-wrap:wrap}
+.erchip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 9px;border:0;border-radius:999px;background:rgba(255,255,255,.05);color:var(--text2);font-size:13px;font-weight:600;box-shadow:inset 0 0 0 1px var(--hair)}
+.erchip span{display:inline-flex;width:16px;height:16px;color:var(--pc)}
+.erchip svg{width:100%;height:100%}
+.erchip.on{background:color-mix(in srgb,var(--pc) 22%,transparent);color:var(--text);box-shadow:inset 0 0 0 1.5px var(--pc)}
+.erin{display:flex;gap:8px}
+.erin input{flex:1;min-width:0}
+.ergrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.ergroup{border-radius:16px;background:rgba(255,255,255,.035);padding:10px 8px 4px 14px;box-shadow:inset 3px 0 0 var(--pc)}
+.ergh{display:flex;align-items:center;gap:8px;margin:0 0 2px}
+.ergi{display:inline-flex;width:18px;height:18px;color:var(--pc)}
+.ergi svg{width:100%;height:100%}
+.ergh h3{margin:0;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--text)}
+.ercount{margin-left:auto;min-width:22px;height:22px;padding:0 7px;border-radius:999px;display:grid;place-items:center;font-size:11px;font-weight:700;background:color-mix(in srgb,var(--pc) 20%,transparent);color:var(--pc)}
+.errow{display:flex;align-items:center;gap:10px;min-height:42px;border-top:1px solid var(--hair)}
+.ergh+.errow{border-top:0}
+.ertext,.btext{flex:1;min-width:0;font-size:15px;line-height:21px;padding:6px 0;outline:none;border-radius:6px;overflow-wrap:anywhere}
+.ertext:empty::before,.btext:empty::before{content:attr(data-ph);color:var(--text3)}
+.ertext:focus,.btext:focus{background:var(--fill);box-shadow:0 0 0 4px var(--fill)}
+.errow.done .ertext,.baglist li.done .btext{color:var(--text3);text-decoration:line-through}
+.errow:hover .edel,.errow:focus-within .edel,.baglist li:hover .edel,.baglist li:focus-within .edel{opacity:1}
+/* ===== Bag Lists ===== */
+.bags{max-width:1100px}
+.bags .rhead{align-items:center}
+.bags .rhead .gap{flex:1}
+.bagsub{margin:0 0 16px}
+.baggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;align-items:start}
+.bag{border-radius:22px;background:rgba(18,14,11,.85);box-shadow:inset 0 0 0 1px var(--hair);padding:14px 12px 10px 16px;transition:box-shadow .3s}
+.bag.packed{box-shadow:inset 0 0 0 1.5px rgba(255,155,36,.55),0 0 40px -16px rgba(255,155,36,.6)}
+.bagh{display:flex;align-items:center;gap:12px}
+.bagic{flex:none;width:46px;height:46px;border:0;border-radius:15px;display:grid;place-items:center;padding:0;background:linear-gradient(160deg,rgba(255,155,36,.28),rgba(255,155,36,.08));color:var(--gold);box-shadow:inset 0 0 0 1px rgba(255,155,36,.35)}
+.bagic span{display:inline-flex;width:24px;height:24px}
+.bagic svg{width:100%;height:100%}
+.bagtt{flex:1;min-width:0}
+.bagtt h2{margin:0;font-family:var(--serif);font-weight:400;font-size:22px;line-height:28px;color:#e9c79f;outline:none;border-radius:6px;overflow-wrap:anywhere}
+.bagtt h2:focus{background:var(--fill);box-shadow:0 0 0 4px var(--fill)}
+.bagtt .meta{display:block;font-size:12px}
+.bag.packed .bagtt .meta{color:var(--gold);font-weight:600}
+.bagx{flex:none;width:30px;height:30px;border:0;border-radius:50%;background:transparent;color:var(--text3);font-size:12px;opacity:0;transition:opacity .15s}
+.bag:hover .bagx,.bagh:focus-within .bagx{opacity:1}
+.bagx:hover{background:var(--fill);color:var(--text)}
+.bagbar{height:4px;border-radius:4px;background:rgba(255,255,255,.07);margin:12px 4px 6px 0;overflow:hidden}
+.bagbar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#c88a2e,var(--orange));transition:width .35s}
+.baglist{list-style:none;margin:0;padding:0}
+.baglist li{display:flex;align-items:center;gap:10px;min-height:42px;border-top:1px solid var(--hair)}
+.baglist li:first-child{border-top:0}
+.bagfoot{display:flex;justify-content:flex-end;margin-top:6px}
+/* ===== Perfumes ===== */
+.pfview{max-width:1100px}
+.pfhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.pfhead .gap{flex:1}
+.pfbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px}
+.pfchips{display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:0}
+.pfchip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:999px;background:rgba(255,255,255,.05);color:var(--text2);font-size:13px;font-weight:600;box-shadow:inset 0 0 0 1px var(--hair)}
+.pfchip.on{background:rgba(255,155,36,.18);color:var(--text);box-shadow:inset 0 0 0 1.5px rgba(255,155,36,.6)}
+.pfchip[style].on{background:color-mix(in srgb,var(--s) 20%,transparent);box-shadow:inset 0 0 0 1.5px var(--s)}
+.pfchipic,.pfsic,.pfdot{display:inline-flex}
+.pfchipic{width:15px;height:15px;color:var(--s)}
+.pfchipic svg,.pfsic svg,.pfdot svg{width:100%;height:100%}
+.pfcn{font-size:11px;font-weight:700;color:var(--text3)}
+.pfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.pfcard{display:flex;flex-direction:column;border-radius:22px;background:rgba(18,14,11,.84);box-shadow:inset 0 0 0 1px var(--hair);overflow:hidden;color:var(--text);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.pfcard:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--pc) 55%,transparent),0 18px 40px -22px var(--pc)}
+.pfart{position:relative;height:160px;display:grid;place-items:center;background:radial-gradient(60% 55% at 50% 64%,color-mix(in srgb,var(--pc) 36%,transparent),transparent 72%),linear-gradient(180deg,rgba(255,255,255,.035),transparent)}
+.pfbottle{display:inline-flex;width:72px;height:108px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.pfbottle svg{width:100%;height:100%}
+.pfbottle.big{width:150px;height:225px;filter:drop-shadow(0 18px 24px rgba(0,0,0,.5))}
+.pfbottle.mini{width:28px;height:42px;filter:none}
+.pfscore{position:absolute;top:10px;right:10px;min-width:34px;height:26px;padding:0 8px;border-radius:999px;display:grid;place-items:center;background:rgba(11,11,11,.72);color:var(--gold);font-size:13px;font-weight:700;box-shadow:inset 0 0 0 1px rgba(255,155,36,.45)}
+.pfwish{position:absolute;top:10px;left:10px;padding:3px 8px;border-radius:999px;background:rgba(11,11,11,.72);color:var(--text2);font-size:11px;font-weight:600}
+.pfbody{display:flex;flex-direction:column;gap:3px;padding:10px 14px 14px}
+.pfn{font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pfb{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pfdots{display:flex;gap:6px;margin-top:6px}
+.pfdot{width:16px;height:16px;color:rgba(255,255,255,.14)}
+.pfdot.on{color:var(--s)}
+.pfempty{display:flex;flex-direction:column;align-items:center;gap:12px;padding:40px 20px;text-align:center;color:var(--text2)}
+.pfempty p{margin:0}
+.pfpage{max-width:1000px}
+.pfhero{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:start}
+.pfstage{position:sticky;top:84px;display:flex;flex-direction:column;align-items:center;gap:14px;padding:20px 16px 18px;border-radius:26px;background:radial-gradient(70% 45% at 50% 34%,color-mix(in srgb,var(--pc) 34%,transparent),transparent 75%),rgba(18,14,11,.84);box-shadow:inset 0 0 0 1px var(--hair)}
+.pfbig{display:grid;place-items:center;min-height:240px}
+.pfshapes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;width:100%}
+.pfshape{height:52px;border:0;border-radius:12px;background:rgba(255,255,255,.04);display:grid;place-items:center;padding:0}
+.pfshape .pfbottle{width:24px;height:36px;filter:none}
+.pfshape.on{background:rgba(255,155,36,.16);box-shadow:inset 0 0 0 1.5px rgba(255,155,36,.6)}
+.pfcolors{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.pfcolor{width:24px;height:24px;border:0;border-radius:50%;padding:0;background:var(--c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.pfcolor.on{box-shadow:0 0 0 2px #120d09,0 0 0 4px var(--c)}
+.pffields{display:flex;flex-direction:column;gap:18px;min-width:0}
+.pffields .flabel{margin:0}
+input.pfname{min-height:56px;padding:0 4px;border-radius:8px;background:transparent;box-shadow:none;font-family:var(--serif);font-size:30px;color:var(--text)}
+input.pfname:focus-visible{outline:none;box-shadow:inset 0 -2px 0 var(--orange)}
+.pfbrand{display:flex;align-items:center;gap:12px;width:100%;padding:10px 14px 10px 10px;border:0;border-radius:18px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--hair);color:var(--text);text-align:left;font:inherit}
+.pfbrand:hover{background:rgba(255,255,255,.08)}
+.pfbrand>span:nth-child(2){flex:1;min-width:0;display:flex;flex-direction:column}
+.pfbrand small{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text3)}
+.pfbrand b{font-size:17px;font-weight:600}
+.pfchev{font-size:22px;color:var(--text3)}
+.mono{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:19px;letter-spacing:.02em;color:var(--gold);background:radial-gradient(circle at 35% 30%,#2e2318,#110c08);box-shadow:inset 0 0 0 1.5px rgba(240,190,110,.6),0 4px 10px rgba(0,0,0,.35)}
+.mono.s2{font-size:15px}
+.mono.s3{font-size:12px;letter-spacing:.04em}
+.mono.empty{background:transparent;box-shadow:none;border:1.5px dashed rgba(255,255,255,.25);color:var(--text3);font-family:inherit;font-size:22px}
+.pfrow{display:flex;flex-direction:column;gap:8px}
+.pflabel{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
+.pfscorebox{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pfbignum{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1;color:var(--gold);min-width:58px}
+.pfof{color:var(--text3);font-size:14px}
+.pfscorebox input[type=range]{flex:1;min-width:160px;height:28px;accent-color:var(--orange)}
+.pfseasons,.pfwear{display:flex;gap:8px;flex-wrap:wrap}
+.pfseason{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px 0 10px;border:0;border-radius:999px;background:rgba(255,255,255,.05);color:var(--text2);font-size:14px;font-weight:600;box-shadow:inset 0 0 0 1px var(--hair)}
+.pfsic{width:18px;height:18px;color:var(--s);opacity:.55}
+.pfseason.on{background:color-mix(in srgb,var(--s) 20%,transparent);color:var(--text);box-shadow:inset 0 0 0 1.5px var(--s)}
+.pfseason.on .pfsic{opacity:1}
+.pfrow .seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:22px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--hair);align-self:flex-start}
+.pfrow .seg button{height:32px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--text2);font-size:13px;font-weight:600}
+.pfrow .seg button.on{background:var(--orange);color:#0b0b0b}
+.bpick{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.bppanel{width:min(780px,100%);max-height:min(86vh,900px);display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:26px;background:#15100c;box-shadow:inset 0 0 0 1px rgba(255,155,36,.25),0 30px 80px rgba(0,0,0,.6)}
+.bphead{display:flex;align-items:center;gap:10px}
+.bphead h2{flex:1;margin:0;font-family:var(--serif);font-weight:400;font-size:24px;color:var(--text)}
+.bpx{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:var(--fill);color:var(--text2)}
+.bppanel input[type=search]{min-height:46px;font-size:16px}
+.bplist{flex:1;min-height:0;overflow-y:auto;padding:2px 2px 6px;-webkit-overflow-scrolling:touch}
+.bplist h3{margin:16px 2px 8px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text3)}
+.bplist>h3:first-child{margin-top:4px}
+.bpgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.bptile{display:flex;align-items:center;gap:10px;min-height:54px;padding:6px 10px 6px 6px;border:0;border-radius:16px;background:rgba(255,255,255,.04);color:var(--text);text-align:left;font-size:13px;font-weight:600;line-height:1.25}
+.bptile:hover{background:rgba(255,155,36,.1)}
+.bptile.on{background:rgba(255,155,36,.12);box-shadow:inset 0 0 0 1.5px var(--orange)}
+.bptile .mono{width:40px;height:40px}
+.bpcustom{width:100%;margin:0 0 4px}
+.bpclear{margin:16px 2px 0;padding:6px 0;border:0;background:transparent;color:var(--text3);text-decoration:underline;font-size:13px}
+.spf header .gap{flex:1}
+.spf header h2{white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.spf header .mini{flex:none}
+.spflist{display:flex;flex-direction:column}
+.spfrow{display:flex;align-items:center;gap:10px;min-height:48px;padding:4px 6px;border-radius:12px;color:var(--text);text-decoration:none}
+.spfrow:hover{background:rgba(255,255,255,.05)}
+.spft{flex:1;min-width:0;display:flex;flex-direction:column}
+.spft b{font-weight:600;font-size:14px;line-height:19px;overflow-wrap:anywhere}
+.spft small{font-size:11px;letter-spacing:.04em;color:var(--text3)}
+.spfs{flex:none;padding:2px 8px;border-radius:999px;background:rgba(255,155,36,.14);color:var(--gold);font-size:12px;font-weight:700}
+.spfpick{width:100%;margin-top:8px}
+@media (max-width:1100px){
+  .tgrid{grid-template-columns:minmax(0,1fr)}
+  .ttri{position:static;order:-1}
+  .ttrimain{display:flex;align-items:center;gap:14px}
+  .ttriart{width:100px;flex:none;margin:0}
+  .ttril{flex:1;min-width:0}
+}
+@media (max-width:820px){
+  .pfhero{grid-template-columns:minmax(0,1fr);gap:18px}
+  .pfstage{position:static}
+  .pfbig{min-height:0}
+  .pfbottle.big{width:110px;height:165px}
+  .pfbar{flex-direction:column;align-items:stretch;gap:10px}
+  .pfchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .pfchips::-webkit-scrollbar{display:none}
+  .pfchip{flex:none}
+  .pfbar .sel{align-self:flex-start}
+  .pfgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pfart{height:136px}
+  .pfbottle{width:60px;height:90px}
+  input.pfname{font-size:26px}
+  .bpick{padding:10px;align-items:flex-end}
+  .bppanel{max-height:90vh;padding:14px;border-radius:22px}
+  .bpgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ergrid,.baggrid{grid-template-columns:minmax(0,1fr)}
+  .ttriart{width:88px}
+}
+@media (pointer:coarse){ .bagx{opacity:.7} .roadbtn{height:38px} .erchip,.pfchip{height:36px} }
 /* ===== library: titles that open into text ===== */
 .library,.libpage{max-width:1040px}
 .libnote{margin:0 0 16px;font-size:14px;color:var(--text2);max-width:70ch}
@@ -1032,7 +1263,7 @@ input.mrow-title:focus-visible{outline:none;box-shadow:inset 0 -1.5px 0 var(--or
       <p class="sync" id="ghLine"></p>
       <p class="sync" id="bkHint"></p>
       <p class="sync" id="sync" role="status"></p>
-      <p class="sync">MOAG beta v0.29</p>
+      <p class="sync">MOAG beta v0.31</p>
     </div>
   </aside>
   <main class="page"><div class="inner">
@@ -1527,7 +1758,7 @@ function plainPaste(e){
   document.execCommand("insertText",false,t);
 }
 function focusNode(id){
-  const el=document.querySelector('.txt[data-id="'+id+'"],.ttext[data-id="'+id+'"],.etext[data-id="'+id+'"]'); if(!el) return;
+  const el=document.querySelector('.txt[data-id="'+id+'"],.ttext[data-id="'+id+'"],.etext[data-id="'+id+'"],.btext[data-id="'+id+'"],.ertext[data-id="'+id+'"]'); if(!el) return;
   el.focus();
   const r=document.createRange(); r.selectNodeContents(el); r.collapse(false);
   const s=getSelection(); s.removeAllRanges(); s.addRange(r);
@@ -1597,7 +1828,7 @@ function draw(){
   const r=route(), p=state.parts[r];
   document.title=p.name+" – MOAG";
   drawNav(r); drawEz(r);
-  const pv=(p.special==="daily"?dailyView(p):p.special==="season"?seasonView(p):p.special==="wins"?winsView(p):p.special==="recipes"?recipesView(p):p.special==="energy"?energyView(p):p.special==="todo"?todoView(p):p.special==="money"?moneyView(p):p.special==="library"?libraryView(p):p.special==="eat"?eatView(p):journalPage(p)||partView(p));
+  const pv=(p.special==="daily"?dailyView(p):p.special==="season"?seasonView(p):p.special==="wins"?winsView(p):p.special==="recipes"?recipesView(p):p.special==="energy"?energyView(p):p.special==="todo"?todoView(p):p.special==="money"?moneyView(p):p.special==="library"?libraryView(p):p.special==="eat"?eatView(p):p.special==="perfumes"?(perfumePage(p)||perfumesView(p)):p.special==="bags"?bagsView(p):journalPage(p)||partView(p));
   if(p.special&&p.special!=="daily"&&!sub()&&!pv.querySelector(".partfoot")) pv.append(partFoot(p));
   $("#view").replaceChildren(pv);
   drawTimer(); drawBkHint();
@@ -1620,9 +1851,9 @@ function drawNav(r){
 }
 let ezDest=null, ezRoute=null;
 function drawEz(r){
-  if(ezRoute!==r){ ezRoute=r; const rp=state.parts[r]; ezDest=r==="action"?"@a":rp.special==="money"?r+"/@open":((rp.special==="shop"||rp.special==="season"||rp.special==="eat")&&rp.nodes.length?r+"/"+rp.nodes[0].id:r); }
+  if(ezRoute!==r){ ezRoute=r; const rp=state.parts[r]; ezDest=r==="action"?"@a":rp.special==="money"?r+"/@open":((rp.special==="shop"||rp.special==="season"||rp.special==="eat"||rp.special==="bags")&&rp.nodes.length?r+"/"+rp.nodes[0].id:r); }
   const sel=$("#ezDest");
-  const opts=[["@a","A-PLAN"],["@z","Z-PLAN"]].concat(...partOrder().filter(p=>p.special!=="daily").map(p=>p.special==="money"?[[p.id+"/@open",(p.name||"Money")+" › Open project"],[p.id+"/@next",(p.name||"Money")+" › Next project"]]:(p.special==="shop"||p.special==="season"||p.special==="eat")&&p.nodes.length?p.nodes.map(c=>[p.id+"/"+c.id,(p.name||"Untitled")+" › "+(c.text||"Untitled")]):[[p.id,p.name||"Untitled"]]));
+  const opts=[["@a","A-PLAN"],["@z","Z-PLAN"]].concat(...partOrder().filter(p=>p.special!=="daily").map(p=>p.special==="todo"?[[p.id,p.name||"To-Do"],[p.id+"/@errand",(p.name||"To-Do")+" › Errands"]]:p.special==="money"?[[p.id+"/@open",(p.name||"Money")+" › Open project"],[p.id+"/@next",(p.name||"Money")+" › Next project"]]:(p.special==="shop"||p.special==="season"||p.special==="eat"||p.special==="bags")&&p.nodes.length?p.nodes.map(c=>[p.id+"/"+c.id,(p.name||"Untitled")+" › "+(c.text||"Untitled")]):[[p.id,p.name||"Untitled"]]));
   if(!opts.some(o=>o[0]===ezDest)) ezDest=opts[0][0];
   sel.replaceChildren(...opts.map(o=>h("option",{value:o[0]},o[1])));
   sel.value=ezDest;
@@ -1635,6 +1866,9 @@ function ezAdd(){
   if(ezDest==="@a"){ state.daily.a.push(N(t)); where="A-PLAN"; }
   else if(ezDest==="@z"){ state.daily.z.push(N(t)); where="Z-PLAN"; }
   else if(ezDest==="@cards"){ state.cards.push({id:uid(),text:t,src:"My own"}); if(!state.daily.cardId) pickCard(); where="Note Cards"; }
+  else if(/\/@errand$/.test(ezDest)){ const tp=state.parts[ezDest.split("/")[0]]; if(!tp) return; if(!Array.isArray(tp.errands)) tp.errands=[];
+    tp.errands.push({id:"er-"+uid(),text:t,where:errPlace,done:false}); where=(tp.name||"To-Do")+" › Errands"; }
+  else if(state.parts[ezDest]&&state.parts[ezDest].special==="perfumes"){ const tp=state.parts[ezDest]; pfItems(tp).push(newPerfume(t)); where=tp.name||"Perfumes"; }
   else if(/\/@(open|next)$/.test(ezDest)){ const a=ezDest.split("/"), mp=state.parts[a[0]]; if(!mp) return; if(!Array.isArray(mp.board)) mp.board=[];
     const ln=a[1]==="@open"?"open":"next"; mp.board.push({id:"mb-"+uid(),title:t,text:"",lane:ln}); where=(mp.name||"Money")+(ln==="open"?" › Open projects":" › Next projects"); }
   else if(ezDest.indexOf("/")>0){ const a=ezDest.split("/"), sp=state.parts[a[0]], col=sp&&sp.nodes.find(c=>c.id===a[1]); if(!col) return; col.children.push(N(t)); where=col.text||sp.name; }
@@ -1763,6 +1997,11 @@ function searchAll(q){
       (p.board||[]).forEach(x=>{ const m=[x.title,x.text].find(hit); if(m) out.push({route:p.id,text:m.length>90?m.slice(0,90)+"…":m,path:(p.name||"")+" › "+(x.lane==="open"?"Open projects":"Next projects")}); });
       return;
     }
+    if(p.special==="perfumes"){
+      if(hit(p.name)) out.push({route:p.id,text:p.name,path:"Part"});
+      pfItems(p).forEach(x=>{ const m=[x.name,x.brand,x.notes,x.feel].find(hit); if(m) out.push({route:p.id+"/"+x.id,text:m.length>90?m.slice(0,90)+"…":m,path:(p.name||"Perfumes")+(m===x.name?"":" › "+(x.name||"Untitled perfume"))}); });
+      return;
+    }
     if(p.special==="recipes"||p.special==="energy"){
       if(hit(p.name)) out.push({route:p.id,text:p.name,path:"Part"});
       p.nodes.forEach(n=>{
@@ -1779,6 +2018,7 @@ function searchAll(q){
     }else{
       if(hit(p.name)) out.push({route:p.id,text:p.name,path:"Part"});
       walk(p.nodes,p.id,p.name||"");
+      (p.errands||[]).forEach(x=>{ if(hit(x.text)) out.push({route:p.id,id:x.id,text:x.text,path:(p.name||"")+" › Errands"}); });
       (p.journal||[]).forEach(j=>{ const m=[j.title,j.text].find(hit); if(m) out.push({route:p.id+"/"+j.id,text:m.length>90?m.slice(0,90)+"…":m,path:(p.journalName||(p.name||"")+" notes")+(m===j.title?"":" › "+noteTitle(j))}); });
       if(hit(p.note)) out.push({route:p.id,text:p.note,path:(p.name||"")+" › note"});
     }
@@ -2151,7 +2391,7 @@ function todoView(p){
   /* lists from other parts, shown with the eye */
   const linked=partOrder().filter(x=>x.showInTodo&&x.id!==p.id&&x.special!=="daily"&&x.special!=="todo");
   const offer=partOrder().filter(x=>!x.showInTodo&&["next-learn","next-levels","next-tasks"].includes(x.id));
-  const others=partOrder().filter(x=>!x.showInTodo&&x.id!==p.id&&!["daily","todo","recipes","energy","money","season","eat","library"].includes(x.special)&&!["next-learn","next-levels","next-tasks"].includes(x.id));
+  const others=partOrder().filter(x=>!x.showInTodo&&x.id!==p.id&&!["daily","todo","recipes","energy","money","season","eat","library","perfumes"].includes(x.special)&&!["next-learn","next-levels","next-tasks"].includes(x.id));
   const linkSec=lp=>{ const items=leaves(lp.nodes,"",[]), op=items.filter(x=>!x.n.done).length;
     return h("section",{class:"tlane tlink"},
       h("div",{class:"tlh"},h("h2",null,lp.name||"Untitled"),h("span",{class:"meta"},op+" open"),h("span",{class:"gap"}),
@@ -2164,24 +2404,318 @@ function todoView(p){
   const view=h("div",{class:"todo"},
     h("header",{class:"thead"},partTitle(p),
       h("div",{class:"tring"},svgEl("tringsvg",ringSvg(main.length?mainDone/main.length:0,54,5)),
-        h("div",null,h("b",null,mainDone+" of "+main.length),h("span",null,main.length?"tasks done":"No tasks yet")))),
+        h("div",null,h("b",null,mainDone+" of "+main.length),h("span",null,main.length?"tasks done":"No tasks yet"))),
+      h("button",{class:"roadbtn"+(p.showRoad?" on":""),type:"button","aria-pressed":p.showRoad?"true":"false",title:"Show or hide the RoadMap here",onclick:()=>{ p.showRoad=!p.showRoad; commit(); }},svgEl("",SVG(MAP_ICON)),"RoadMap")),
+    p.showRoad?roadMini(p):null,
     h("div",{class:"tlinks"},h("span",{class:"meta"},"Show here:"),
       linked.map(lp=>eyeToggle(lp)),offer.map(lp=>eyeToggle(lp)),
       others.length?h("select",{class:"sel","aria-label":"Show another list in To-Do",onchange:e=>{ const lp=state.parts[e.target.value]; if(lp){ lp.showInTodo=true; commit(); } }},
         h("option",{value:""},"+ Another list"),others.map(x=>h("option",{value:x.id},x.name||"Untitled"))):null),
     planSec("A-PLAN",d.a,"aplan"),
-    h("section",{class:"tlane tmain"},
+    h("div",{class:"tgrid"},h("section",{class:"tlane tmain"},
       h("div",{class:"tlh"},h("h2",null,"Tasks"),h("span",{class:"gap"}),
         allDone?h("button",{class:"tmini",type:"button",onclick:()=>{ remember(); p.nodes=p.nodes.filter(x=>!x.done); commit(); toast("Cleared "+allDone+" done "+(allDone===1?"task":"tasks"),true); }},"Clear done ("+allDone+")"):null),
       h("div",{class:"tadd2"},
         ain=h("input",{type:"text",placeholder:"What needs doing?","aria-label":"New task","data-col":"todo-add",onkeydown:e=>{ if(e.key==="Enter") add(); }}),
         h("button",{class:"btn",type:"button",onclick:add},"Add")),
-      box(main,"main","Nothing to do. Write the first task above.")),
+      box(main,"main","Nothing to do. Write the first task above.")),triAside()),
     later.length?h("details",{class:"tlane tlater"},h("summary",null,h("span",{class:"tlh"},h("h2",null,"Later"),h("span",{class:"meta"},later.length+(later.length===1?" task":" tasks")))),box(later,"later","")):null,
     linked.map(linkSec),
-    planSec("Z-PLAN",d.z,"zplan"));
+    planSec("Z-PLAN",d.z,"zplan"),
+    errandsEl(p));
   if(todoNew) setTimeout(()=>{ todoNew=null; },600);
   return view;
+}
+
+/* ---------- perfumes: one list, shown in its own tab and on each season ---------- */
+const BRAND_GROUPS=[
+  ["Designer",["Chanel","Dior","Tom Ford","Yves Saint Laurent","Giorgio Armani","Versace","Prada","Gucci","Hermès","Guerlain","Givenchy","Rabanne","Jean Paul Gaultier","Dolce & Gabbana","Burberry","Valentino","Carolina Herrera","Montblanc","Calvin Klein","Hugo Boss","Azzaro","Lancôme","Viktor & Rolf","Bvlgari","Cartier","Mugler","Issey Miyake","Ralph Lauren","Narciso Rodriguez","Louis Vuitton","Loewe","Bottega Veneta","Davidoff","Jimmy Choo","Coach","Lacoste","Diesel","Abercrombie & Fitch"]],
+  ["Niche",["Xerjoff","Creed","Parfums de Marly","Maison Francis Kurkdjian","Initio","Amouage","Roja Parfums","Le Labo","Byredo","Diptyque","Maison Margiela","Kilian","Tiziana Terenzi","Nishane","Mancera","Montale","Frédéric Malle","Penhaligon’s","Memo Paris","Clive Christian","Ex Nihilo","Acqua di Parma","Jo Malone London","Nasomatto","Orto Parisi","Bond No. 9","Serge Lutens","Maison Crivelli","BDK Parfums","Vilhelm Parfumerie","Kayali","Sospiro","Boadicea the Victorious","Escentric Molecules","Ormonde Jayne","Zoologist","Goldfield & Banks","Matière Première","Atelier Cologne","Electimuss","Imaginary Authors","Juliette Has a Gun"]],
+  ["Middle East",["Lattafa","Armaf","Rasasi","Afnan","Ajmal","Al Haramain","Swiss Arabian","Arabian Oud","Rayhaan","French Avenue","Maison Alhambra","Fragrance World","Khadlaj","Ard Al Zaafaran","Paris Corner","Nabeel","Abdul Samad Al Qurashi"]],
+  ["High street",["Zara","Dossier","Victoria’s Secret","Bath & Body Works","Alexandria Fragrances","Oakcha"]]
+];
+const ALL_BRANDS=[].concat(...BRAND_GROUPS.map(g=>g[1]));
+const BOTTLES=[["classic","Classic"],["round","Round"],["tall","Tall"],["gem","Gem"],["flask","Flask"],["tower","Tower"]];
+const JUICE=[["amber","#e3a24a","Amber"],["gold","#f2c94c","Gold"],["rose","#ec98ad","Rose"],["ocean","#62a8dc","Blue"],["green","#86c47a","Green"],["clear","#e2eaec","Clear"],["smoke","#6a6370","Smoke"],["violet","#a17fdc","Violet"],["ruby","#d65a54","Red"]];
+const PF_STATUS=[["owned","In my collection"],["wish","Wishlist"],["tried","Tried it"]];
+const PF_WEAR=["Day","Night","Work","Date","Gym","Special"];
+const PF_ICON='<path d="M9 3h6v3H9zM10.5 6v2.2M13.5 6v2.2"/><rect x="6" y="8.2" width="12" height="12.8" rx="2.6"/><path d="M9 13h6"/>';
+let pfFilter="all", pfSort="new", bottleSeq=0;
+function pfPart(){ return Object.keys(state.parts).map(k=>state.parts[k]).find(x=>x&&x.special==="perfumes"); }
+function pfItems(pp){ if(!pp) return []; if(!Array.isArray(pp.items)) pp.items=[]; return pp.items; }
+function juice(c){ return (JUICE.find(j=>j[0]===c)||JUICE[0])[1]; }
+function monogram(name){
+  const w=String(name||"").replace(/[’'.]/g,"").split(/[\s&-]+/).filter(x=>x&&!/^(de|of|the|and|di|la|le|no)$/i.test(x));
+  if(!w.length) return "?";
+  return (w.length===1?w[0].slice(0,1):w.slice(0,3).map(x=>x[0]).join("")).toUpperCase();
+}
+function monoEl(name,cls){ const m=monogram(name); return h("span",{class:"mono"+(m.length>2?" s3":m.length>1?" s2":"")+(cls?" "+cls:""),"aria-hidden":"true"},m); }
+function seasonName(k){ const sp=Object.keys(state.parts).map(id=>state.parts[id]).find(x=>x&&x.season===k); return (sp&&sp.name)||k.charAt(0).toUpperCase()+k.slice(1); }
+/* original bottle drawings, coloured by the juice; the label carries the brand's initials */
+function bottleSvg(shape,color,mono){
+  const c=juice(color), k="pb"+(++bottleSeq);
+  const S={
+    classic:{b:'<rect x="16" y="46" width="48" height="68" rx="6"/>',lv:62,n:[34,38,12,9],cap:'<rect x="27" y="12" width="26" height="27" rx="3"/>',l:[25,74,30,20],hi:"M22 54v50",cp:"dark"},
+    round:{b:'<circle cx="40" cy="84" r="30"/>',lv:70,n:[34,44,12,12],cap:'<circle cx="40" cy="30" r="14"/>',l:[27,84,26,15],hi:"M19 76a22 22 0 0 1 9-15",cp:"gold"},
+    tall:{b:'<rect x="25" y="34" width="30" height="80" rx="13"/>',lv:58,n:[35,26,10,9],cap:'<rect x="30" y="5" width="20" height="22" rx="9"/>',l:[29,68,22,22],hi:"M30 44v58",cp:"dark"},
+    gem:{b:'<path d="M40 44 66 58v42L40 114 14 100V58z"/>',lv:66,n:[35,36,10,9],cap:'<path d="M40 6 54 15v15l-14 8-14-8V15z"/>',l:[27,74,26,18],hi:"M19 63v34",cp:"gold",extra:'<path d="M40 44v70M14 58l26 14 26-14" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="1"/>'},
+    flask:{b:'<path d="M14 74a26 26 0 0 1 52 0v26a14 14 0 0 1-14 14H28a14 14 0 0 1-14-14z"/>',lv:72,n:[34,40,12,9],cap:'<rect x="31" y="11" width="18" height="30" rx="2"/>',l:[26,80,28,18],hi:"M20 80v18",cp:"wood"},
+    tower:{b:'<path d="M24 50h32l6 10v48a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6V60z"/>',lv:66,n:[35,42,10,9],cap:'<rect x="29" y="26" width="22" height="17" rx="2"/><rect x="33" y="11" width="14" height="16" rx="2"/>',l:[27,76,26,20],hi:"M24 64v42",cp:"dark"}
+  };
+  const s=S[shape]||S.classic, capFill=s.cp==="gold"?"url(#g"+k+")":s.cp==="wood"?"#6b4428":"url(#d"+k+")";
+  const m=String(mono||""), fs=m.length>2?7:m.length>1?8.5:10;
+  return '<svg viewBox="0 0 80 120" aria-hidden="true"><defs>'+
+    '<clipPath id="c'+k+'">'+s.b+'</clipPath>'+
+    '<linearGradient id="j'+k+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+c+'" stop-opacity=".95"/><stop offset="1" stop-color="'+c+'" stop-opacity=".62"/></linearGradient>'+
+    '<linearGradient id="g'+k+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3a3"/><stop offset=".5" stop-color="#c89434"/><stop offset="1" stop-color="#7a5418"/></linearGradient>'+
+    '<linearGradient id="d'+k+'" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2d22"/><stop offset=".45" stop-color="#15100c"/><stop offset="1" stop-color="#2a2019"/></linearGradient>'+
+    '</defs>'+
+    '<rect x="'+s.n[0]+'" y="'+s.n[1]+'" width="'+s.n[2]+'" height="'+s.n[3]+'" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.5)" stroke-width="1"/>'+
+    '<g fill="rgba(255,255,255,.07)" stroke="none">'+s.b+'</g>'+
+    '<g clip-path="url(#c'+k+')"><rect x="0" y="'+s.lv+'" width="80" height="'+(120-s.lv)+'" fill="url(#j'+k+')"/><rect x="0" y="'+s.lv+'" width="80" height="2" fill="#fff" opacity=".28"/></g>'+
+    (s.extra||"")+
+    '<g fill="none" stroke="rgba(255,255,255,.62)" stroke-width="1.4" stroke-linejoin="round">'+s.b+'</g>'+
+    '<path d="'+s.hi+'" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round"/>'+
+    '<g fill="'+capFill+'" stroke="rgba(240,195,120,.75)" stroke-width="1.1">'+s.cap+'</g>'+
+    (m?'<rect x="'+s.l[0]+'" y="'+s.l[1]+'" width="'+s.l[2]+'" height="'+s.l[3]+'" rx="2" fill="rgba(255,248,236,.9)"/>'+
+      '<text x="'+(s.l[0]+s.l[2]/2)+'" y="'+(s.l[1]+s.l[3]/2+fs*.36)+'" text-anchor="middle" font-family="Georgia,serif" font-size="'+fs+'" letter-spacing=".5" fill="#2a1d12">'+m.replace(/[<&>]/g,"")+'</text>':"")+
+    '</svg>';
+}
+function bottleEl(x,cls){ const e=h("span",{class:"pfbottle"+(cls?" "+cls:""),"aria-hidden":"true",style:"--pc:"+juice(x.color)}); e.innerHTML=bottleSvg(x.bottle,x.color,x.brand?monogram(x.brand):""); return e; }
+function newPerfume(name,season){ return {id:"pf-"+uid(),name:name||"",brand:"",bottle:"classic",color:"amber",seasons:season?[season]:[],score:0,status:"owned",wear:[],notes:"",feel:"",at:Date.now()}; }
+function scoreTxt(v){ v=+v||0; return v?(v%1?v.toFixed(1):String(v)):"–"; }
+function seasonDots(x){ return h("span",{class:"pfdots","aria-label":(x.seasons||[]).length?"Seasons: "+(x.seasons||[]).map(seasonName).join(", "):"No season"},
+  Object.keys(SEASONS).map(k=>{ const on=(x.seasons||[]).includes(k), e=h("span",{class:"pfdot"+(on?" on":""),style:"--s:"+SEASONS[k].c,title:seasonName(k)}); e.innerHTML=SVG(SEASONS[k].i); return e; })); }
+
+/* brand picker: every brand as a tile with its initials; type any other brand too */
+function brandPicker(cur,onPick){
+  const back=document.activeElement; let q, ov;
+  const close=()=>{ ov.remove(); document.removeEventListener("keydown",esc,true); try{ if(back&&back.isConnected) back.focus(); }catch(e){} };
+  const esc=e=>{ if(e.key==="Escape"){ e.preventDefault(); e.stopPropagation(); close(); } };
+  const pick=n=>{ close(); onPick(n); };
+  const list=h("div",{class:"bplist"});
+  const fill=()=>{
+    const raw=q.value.trim(), t=raw.toLowerCase(); list.replaceChildren();
+    BRAND_GROUPS.forEach(([g,names])=>{ const m=names.filter(n=>!t||n.toLowerCase().indexOf(t)>=0); if(!m.length) return;
+      list.append(h("h3",null,g),h("div",{class:"bpgrid"},m.map(n=>h("button",{class:"bptile"+(n===cur?" on":""),type:"button",onclick:()=>pick(n)},monoEl(n),h("span",null,n))))); });
+    if(raw&&!ALL_BRANDS.some(n=>n.toLowerCase()===t)) list.append(h("h3",null,list.children.length?"Not in the list?":"Your own brand"),h("button",{class:"bptile bpcustom",type:"button",onclick:()=>pick(raw)},monoEl(raw),h("span",null,"Use “"+raw+"”")));
+    if(cur) list.append(h("button",{class:"bpclear",type:"button",onclick:()=>pick("")},"No brand"));
+  };
+  ov=h("div",{class:"bpick",role:"dialog","aria-modal":"true","aria-label":"Choose a brand",onclick:e=>{ if(e.target===ov) close(); }},
+    h("div",{class:"bppanel"},
+      h("div",{class:"bphead"},h("h2",null,"Choose a brand"),h("button",{class:"bpx",type:"button","aria-label":"Close",onclick:close},"✕")),
+      q=h("input",{type:"search",placeholder:"Search, or type any brand…","aria-label":"Search brands",autocomplete:"off",oninput:fill,onkeydown:e=>{ if(e.key==="Enter"){ e.preventDefault(); const f=list.querySelector("button"); if(f) f.click(); } }}),
+      list));
+  document.body.append(ov); document.addEventListener("keydown",esc,true); fill();
+  if(!matchMedia("(pointer:coarse)").matches) q.focus(); else { const b=ov.querySelector(".bpx"); if(b) b.focus(); }
+}
+
+function perfumesView(p){
+  const all=pfItems(p);
+  const add=()=>{ const x=newPerfume(""); all.push(x); shopFocus="pfname-"+x.id; touch(); goSub(p,x.id); };
+  const F=[["all","All",null]].concat(Object.keys(SEASONS).map(k=>[k,seasonName(k),SEASONS[k]]),[["owned","Collection",null],["wish","Wishlist",null]]);
+  if(!F.some(f=>f[0]===pfFilter)) pfFilter="all";
+  const pass=x=>pfFilter==="all"?true:SEASONS[pfFilter]?(x.seasons||[]).includes(pfFilter):x.status===pfFilter;
+  const cmp={new:(a,b)=>(b.at||0)-(a.at||0),score:(a,b)=>(+b.score||0)-(+a.score||0)||(b.at||0)-(a.at||0),name:(a,b)=>String(a.name||"").localeCompare(String(b.name||"")),brand:(a,b)=>String(a.brand||"~").localeCompare(String(b.brand||"~"))||String(a.name||"").localeCompare(String(b.name||""))};
+  const list=all.filter(pass).sort(cmp[pfSort]||cmp.new);
+  const count=k=>k==="all"?all.length:SEASONS[k]?all.filter(x=>(x.seasons||[]).includes(k)).length:all.filter(x=>x.status===k).length;
+  const card=x=>h("a",{class:"pfcard",href:"#"+p.id+"/"+x.id,style:"--pc:"+juice(x.color)},
+    h("div",{class:"pfart"},bottleEl(x),+x.score?h("span",{class:"pfscore"},scoreTxt(x.score)):null,x.status==="wish"?h("span",{class:"pfwish"},"Wishlist"):null),
+    h("div",{class:"pfbody"},
+      h("b",{class:"pfn"},x.name||"Untitled perfume"),
+      h("span",{class:"pfb"},x.brand||"No brand yet"),
+      seasonDots(x)));
+  return h("div",{class:"pfview"},
+    h("header",{class:"pfhead"},partTitle(p),h("span",{class:"meta"},all.length?all.length+(all.length===1?" perfume":" perfumes"):""),h("span",{class:"gap"}),
+      h("button",{class:"btn",type:"button",onclick:add},"+ New perfume")),
+    all.length?h("div",{class:"pfbar"},
+      h("div",{class:"pfchips",role:"group","aria-label":"Show"},F.map(f=>h("button",{class:"pfchip"+(pfFilter===f[0]?" on":""),type:"button","aria-pressed":pfFilter===f[0]?"true":"false",style:f[2]?"--s:"+f[2].c:null,onclick:()=>{ pfFilter=f[0]; draw(); }},
+        f[2]?svgEl("pfchipic",SVG(f[2].i)):null,f[1],h("span",{class:"pfcn"},String(count(f[0])))))),
+      h("select",{class:"sel","aria-label":"Sort perfumes",onchange:e=>{ pfSort=e.target.value; draw(); }},
+        [["new","Newest first"],["score","Best score"],["name","Name A to Z"],["brand","By brand"]].map(o=>h("option",{value:o[0],selected:pfSort===o[0]},o[1])))):null,
+    list.length?h("div",{class:"pfgrid"},list.map(card))
+      :all.length?h("p",{class:"empty"},"No perfumes here yet.")
+      :h("div",{class:"pfempty"},bottleEl({bottle:"round",color:"amber",brand:""}),h("p",null,"Your perfume shelf is empty."),h("button",{class:"btn",type:"button",onclick:add},"Add your first perfume")));
+}
+
+function perfumePage(p){
+  const id=sub(); if(!id) return null;
+  const x=pfItems(p).find(y=>y.id===id); if(!x) return null;
+  ["seasons","wear"].forEach(k=>{ if(!Array.isArray(x[k])) x[k]=[]; });
+  const set=(k,v)=>{ x[k]=v; commit(); };
+  const tog=(k,v)=>{ const a=x[k], i=a.indexOf(v); if(i<0) a.push(v); else a.splice(i,1); commit(); };
+  let num, art;
+  const redrawArt=()=>{ if(art) art.replaceChildren(bottleEl(x,"big")); };
+  return h("div",{class:"pfpage",style:"--pc:"+juice(x.color)},
+    h("div",{class:"rtop"},h("a",{class:"back",href:"#"+p.id},"‹ "+(p.name||"Perfumes")),h("span",{class:"gap"}),h("span",{class:"meta"},"Added "+new Date(x.at||Date.now()).toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}))),
+    h("div",{class:"pfhero"},
+      h("div",{class:"pfstage"},
+        art=h("div",{class:"pfbig"},bottleEl(x,"big")),
+        h("div",{class:"pfshapes",role:"group","aria-label":"Bottle"},BOTTLES.map(b=>h("button",{class:"pfshape"+(x.bottle===b[0]?" on":""),type:"button",title:b[1],"aria-label":b[1]+" bottle","aria-pressed":x.bottle===b[0]?"true":"false",onclick:()=>set("bottle",b[0])},bottleEl({bottle:b[0],color:x.color,brand:""})))),
+        h("div",{class:"pfcolors",role:"group","aria-label":"Colour"},JUICE.map(j=>h("button",{class:"pfcolor"+(x.color===j[0]?" on":""),type:"button",title:j[2],"aria-label":j[2],"aria-pressed":x.color===j[0]?"true":"false",style:"--c:"+j[1],onclick:()=>set("color",j[0])})))),
+      h("div",{class:"pffields"},
+        fin(x.name,"Perfume name","Perfume name",v=>{ x.name=v; },{class:"pfname","data-col":"pfname-"+x.id}),
+        h("button",{class:"pfbrand",type:"button",onclick:()=>brandPicker(x.brand,v=>{ x.brand=v; commit(); })},
+          x.brand?monoEl(x.brand):h("span",{class:"mono empty","aria-hidden":"true"},"+"),
+          h("span",null,h("small",null,"Brand"),h("b",null,x.brand||"Choose a brand")),h("span",{class:"pfchev","aria-hidden":"true"},"›")),
+        h("div",{class:"pfrow"},h("span",{class:"pflabel"},"Score"),
+          h("div",{class:"pfscorebox"},
+            num=h("b",{class:"pfbignum"},scoreTxt(x.score)),h("span",{class:"pfof"},"/ 10"),
+            h("input",{type:"range",min:"0",max:"10",step:"0.5",value:String(+x.score||0),"aria-label":"Score out of 10",
+              oninput:e=>{ x.score=+e.target.value; num.textContent=scoreTxt(x.score); touch(); }}))),
+        h("div",{class:"pfrow"},h("span",{class:"pflabel"},"Seasons"),
+          h("div",{class:"pfseasons"},Object.keys(SEASONS).map(k=>{ const on=x.seasons.includes(k);
+            return h("button",{class:"pfseason"+(on?" on":""),type:"button","aria-pressed":on?"true":"false",style:"--s:"+SEASONS[k].c,onclick:()=>tog("seasons",k)},svgEl("pfsic",SVG(SEASONS[k].i)),seasonName(k)); }))),
+        h("div",{class:"pfrow"},h("span",{class:"pflabel"},"Status"),
+          h("div",{class:"seg"},PF_STATUS.map(s=>h("button",{type:"button",class:x.status===s[0]?"on":null,"aria-pressed":x.status===s[0]?"true":"false",onclick:()=>set("status",s[0])},s[1])))),
+        h("div",{class:"pfrow"},h("span",{class:"pflabel"},"Wear it for"),
+          h("div",{class:"pfwear"},PF_WEAR.map(w=>h("button",{class:"pfchip"+(x.wear.includes(w)?" on":""),type:"button","aria-pressed":x.wear.includes(w)?"true":"false",onclick:()=>tog("wear",w)},w)))),
+        h("label",{class:"flabel"},"Scent notes",fta(x.notes,"Top, heart and base notes. For example: bergamot, lavender, vanilla, oud","Scent notes",v=>{ x.notes=v; },{class:"pfta"})),
+        h("label",{class:"flabel"},"Feelings and thoughts",fta(x.feel,"How it makes you feel, compliments, how long it lasts, when you love it…","Feelings and thoughts",v=>{ x.feel=v; },{class:"pfta"})),
+        h("div",{class:"tools",style:"margin-top:8px"},h("span",{class:"gap"}),
+          h("button",{class:"btn line danger",type:"button",onclick:()=>{ remember(); const a=pfItems(p); a.splice(a.indexOf(x),1); touch(); goSub(p,""); toast("Deleted "+(x.name||"the perfume"),true); }},"Delete perfume")))));
+}
+
+/* the Perfumes card on each season page: the same perfumes, picked by season */
+function seasonPerfumes(sp){
+  const pp=pfPart(); if(!pp||!sp.season) return null;
+  const k=sp.season, all=pfItems(pp), mine=all.filter(x=>(x.seasons||[]).includes(k)).sort((a,b)=>(+b.score||0)-(+a.score||0)), rest=all.filter(x=>!(x.seasons||[]).includes(k));
+  let inp;
+  const add=()=>{ const t=inp.value.trim(); if(!t){ inp.focus(); return; } all.push(newPerfume(t,k)); shopFocus="pfadd-"+k; commit(); toast("Added "+t+" to "+(pp.name||"Perfumes")); };
+  return h("section",{class:"scat spf"},
+    h("header",null,svgEl("sico",SVG(PF_ICON)),h("h2",null,pp.name||"Perfumes"),mine.length>0&&h("span",{class:"tag"},mine.length),h("span",{class:"gap"}),
+      h("a",{class:"mini",href:"#"+pp.id,onclick:()=>{ pfFilter=k; }},"Open all")),
+    mine.length?h("div",{class:"spflist"},mine.map(x=>h("a",{class:"spfrow",href:"#"+pp.id+"/"+x.id},bottleEl(x,"mini"),
+        h("span",{class:"spft"},h("b",null,x.name||"Untitled perfume"),h("small",null,x.brand||"No brand")),
+        +x.score?h("span",{class:"spfs"},scoreTxt(x.score)):null)))
+      :h("p",{class:"empty"},"No perfumes for "+(sp.name||k).toLowerCase()+" yet."),
+    h("div",{class:"additem"},
+      inp=h("input",{type:"text",placeholder:"Add a perfume…","aria-label":"Add a perfume for "+(sp.name||k),"data-col":"pfadd-"+k,onkeydown:e=>{ if(e.key==="Enter") add(); }}),
+      h("button",{class:"btn line",type:"button",onclick:add},"Add")),
+    rest.length?h("select",{class:"sel spfpick","aria-label":"Add a perfume you already have to "+(sp.name||k),onchange:e=>{ const x=all.find(y=>y.id===e.target.value); if(x){ x.seasons=(x.seasons||[]).concat(k); commit(); toast((x.name||"The perfume")+" now shows in "+(sp.name||k)); } }},
+      h("option",{value:""},"+ One from your perfumes"),rest.map(x=>h("option",{value:x.id},(x.name||"Untitled")+(x.brand?" · "+x.brand:"")))):null);
+}
+
+/* ---------- bag lists: what to pack, one card per bag ---------- */
+const BAG_ICONS={
+  suitcase:'<rect x="3.5" y="7" width="17" height="13" rx="2.5"/><path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2M8 7v13M16 7v13"/>',
+  backpack:'<path d="M7 9a5 5 0 0 1 10 0v10.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 19.5z"/><path d="M10 4.4V3.5h4v.9M9.5 14h5v3h-5z"/>',
+  duffel:'<path d="M4 10.5C4 9 5 8 6.5 8h11C19 8 20 9 20 10.5V17a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17z"/><path d="M9 8c0-2 1.3-3 3-3s3 1 3 3M4 12.5h16"/>',
+  tote:'<path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/>',
+  briefcase:'<rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V6a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 6v1.5M3.5 12.5h17"/>'
+};
+const BAG_KEYS=Object.keys(BAG_ICONS);
+function seedBags(){
+  const F=(id,t,kids,icon)=>{ const n=N(t,kids); n.id=id; if(icon) n.icon=icon; return n; };
+  const L=(pre,arr)=>arr.map((t,i)=>F(pre+i,t));
+  return [
+    F("bg-travel","Travel",L("bgt-",["Passport and ID","Wallet and cards","Phone charger","Power bank","Headphones","Toothbrush and toothpaste","Deodorant","Perfume (travel size)","Clothes for each day","Underwear and socks","Medicine","Sunglasses"]),"suitcase"),
+    F("bg-gym","Gym",L("bgg-",["Towel","Water bottle","Training shoes","Headphones","Lock"]),"duffel"),
+    F("bg-day","Day out",L("bgd-",["Wallet","Keys","Phone","Sunglasses","Gum"]),"backpack")
+  ];
+}
+function bagsView(p){
+  const addBag=()=>{ const b=N("New bag"); b.icon="tote"; p.nodes.push(b); shopFocus="bagname-"+b.id; commit(); };
+  const bag=b=>{
+    const items=b.children, dn=items.filter(x=>x.done).length, all=items.length&&dn===items.length; let inp;
+    const add=()=>{ const t=inp.value.trim(); if(!t){ inp.focus(); return; } items.push(N(t)); shopFocus=b.id; commit(); };
+    const icon=BAG_ICONS[b.icon]?b.icon:"tote";
+    return h("section",{class:"bag"+(all?" packed":"")},
+      h("header",{class:"bagh"},
+        h("button",{class:"bagic",type:"button",title:"Change the bag icon","aria-label":"Change the bag icon",onclick:()=>{ b.icon=BAG_KEYS[(BAG_KEYS.indexOf(icon)+1)%BAG_KEYS.length]; commit(); }},svgEl("",SVG(BAG_ICONS[icon]))),
+        h("div",{class:"bagtt"},
+          h("h2",{contenteditable:"true",spellcheck:"false",role:"textbox","aria-label":"Bag name","data-col":"bagname-"+b.id,onpaste:plainPaste,
+            oninput:e=>{ b.text=e.target.textContent.trim(); touch(); },onblur:()=>drawEz(p.id),onkeydown:e=>{ if(e.key==="Enter"){ e.preventDefault(); e.target.blur(); } }},b.text),
+          h("span",{class:"meta"},items.length?(all?"All packed":dn+" of "+items.length+" packed"):"Empty")),
+        h("button",{class:"bagx",type:"button",title:"Delete this bag","aria-label":"Delete the bag "+(b.text||""),onclick:()=>{ remember(); p.nodes.splice(p.nodes.indexOf(b),1); commit(); toast("Deleted "+(b.text||"the bag"),true); }},"✕")),
+      h("div",{class:"bagbar","aria-hidden":"true"},h("i",{style:"width:"+(items.length?Math.round(dn/items.length*100):0)+"%"})),
+      items.length?h("ul",{class:"baglist"},items.map(x=>h("li",{class:x.done?"done":null},
+        h("button",{class:"tcheck"+(x.done?" on":""),type:"button","aria-pressed":x.done?"true":"false","aria-label":(x.done?"Unpack: ":"Packed: ")+(x.text||"item"),onclick:()=>{ x.done=!x.done; commit(); }}),
+        h("span",{class:"btext",contenteditable:"true",spellcheck:"false",role:"textbox","aria-label":"Item","data-ph":"write the item","data-id":x.id,onpaste:plainPaste,
+          oninput:e=>{ if(!e.target.textContent) e.target.innerHTML=""; x.text=e.target.textContent; touch(); },onkeydown:e=>{ if(e.key==="Enter"){ e.preventDefault(); e.target.blur(); } }},x.text),
+        h("button",{class:"edel",type:"button",title:"Remove","aria-label":"Remove "+(x.text||"this item"),onclick:()=>{ remember(); items.splice(items.indexOf(x),1); commit(); toast("Removed "+(x.text||"the item"),true); }},"✕"))))
+        :h("p",{class:"eempty"},"Nothing in this bag yet."),
+      h("div",{class:"eadd"},
+        inp=h("input",{type:"text",placeholder:"Add an item…","aria-label":"Add to "+(b.text||"this bag"),"data-col":b.id,onkeydown:e=>{ if(e.key==="Enter") add(); }}),
+        h("button",{class:"btn line",type:"button",onclick:add},"Add")),
+      dn?h("div",{class:"bagfoot"},h("button",{class:"tmini",type:"button",onclick:()=>{ remember(); items.forEach(x=>{ x.done=false; }); commit(); toast("Unpacked "+(b.text||"the bag"),true); }},"Unpack all")):null);
+  };
+  return h("div",{class:"bags"},
+    h("header",{class:"rhead"},partTitle(p),h("span",{class:"gap"}),h("button",{class:"btn",type:"button",onclick:addBag},"+ New bag")),
+    h("p",{class:"meta bagsub"},"Tick things as you pack them. “Unpack all” starts the list fresh for the next trip."),
+    p.nodes.length?h("div",{class:"baggrid"},p.nodes.map(bag)):h("p",{class:"empty"},"No bags yet. Add the first one."));
+}
+
+/* ---------- To-Do extras: RoadMap to read, the Trinity beside the tasks, and Errands ---------- */
+const MAP_ICON='<path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/>';
+function roadMini(p){
+  const steps=(state.roadmap||[]).filter(n=>(n.text||"").trim()), nextI=steps.findIndex(n=>!n.done), dn=steps.filter(n=>n.done).length;
+  const kids=n=>(n.children||[]).filter(c=>(c.text||"").trim());
+  return h("section",{class:"troad","aria-label":"RoadMap"},
+    h("div",{class:"troadh"},svgEl("troadic",SVG(MAP_ICON)),h("h2",null,"RoadMap"),h("span",{class:"meta"},steps.length?dn+" of "+steps.length+" done":""),h("span",{class:"gap"}),
+      h("a",{class:"tmini",href:"#action"},"Edit in Core"),
+      h("button",{class:"tmini",type:"button",title:"Hide the RoadMap","aria-label":"Hide the RoadMap",onclick:()=>{ p.showRoad=false; commit(); }},"✕")),
+    steps.length?h("ol",{class:"troadl"},steps.map((n,i)=>h("li",{class:n.done?"done":i===nextI?"now":null},
+      h("span",{class:"troaddot","aria-hidden":"true"}),
+      h("div",{class:"troadb"},
+        h("span",{class:"troadt"},n.text,i===nextI?h("em",null,"Next"):null),
+        kids(n).length?h("span",{class:"troads"},kids(n).map((c,j)=>[j?" · ":null,h("span",{class:c.done?"d":null},c.text)])):null))))
+    :h("p",{class:"tempty"},"The RoadMap is empty. Add its steps in Core."));
+}
+function triAside(){
+  const d=state.daily; if(!Array.isArray(d.tri)) d.tri=[];
+  const tri=d.tri, has=t=>!!(t&&(t.text||"").trim()), filled=tri.filter(has).length, dn=tri.filter(t=>has(t)&&t.done).length;
+  const P=[[60,12],[108,94],[12,94]], on=i=>has(tri[i])&&tri[i].done;
+  let s='<svg viewBox="0 0 120 106" aria-hidden="true"><path class="tf" d="M60 12 108 94H12z"/>';
+  [[0,1],[1,2],[2,0]].forEach(([a,b])=>{ s+='<line class="te'+(on(a)&&on(b)?" on":"")+'" x1="'+P[a][0]+'" y1="'+P[a][1]+'" x2="'+P[b][0]+'" y2="'+P[b][1]+'"/>'; });
+  P.forEach((q,i)=>{ s+='<circle class="tv'+(on(i)?" on":"")+'" cx="'+q[0]+'" cy="'+q[1]+'" r="10"/><text class="tvt'+(on(i)?" on":"")+'" x="'+q[0]+'" y="'+(q[1]+4)+'">'+(i+1)+'</text>'; });
+  s+='<text class="tc" x="60" y="72">'+dn+'/'+(filled||3)+'</text></svg>';
+  const art=h("div",{class:"ttriart"}); art.innerHTML=s;
+  return h("aside",{class:"ttri"+(filled&&dn===filled?" full":""),"aria-label":"THE 1HR EACH"},
+    h("div",{class:"ttrih"},h("h2",null,"THE 1HR EACH"),h("span",{class:"meta"},"Trinity · today")),
+    h("div",{class:"ttrimain"},art,
+      h("div",{class:"ttril"},[0,1,2].map(i=>{ const t=tri[i];
+        return has(t)?h("button",{class:"ttrir"+(t.done?" on":""),type:"button","aria-pressed":t.done?"true":"false","aria-label":(t.done?"Mark as not done: ":"Mark one hour done: ")+t.text,onclick:()=>{ t.done=!t.done; commit(); }},
+            h("span",{class:"ttrin"},String(i+1)),h("span",{class:"ttrit"},t.text),h("span",{class:"ttrihr"},t.done?"Done":"1 hr"))
+          :h("a",{class:"ttrir empty",href:"#action"},h("span",{class:"ttrin"},String(i+1)),h("span",{class:"ttrit"},"Empty. Write it in Core")); }))),
+    h("p",{class:"ttrif"},!filled?"Write your three things in Core.":dn===filled?"All done for today.":(filled-dn)+(filled-dn===1?" hour":" hours")+" left today"));
+}
+const PLACES=[
+  ["groceries","Groceries",'<path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.5 8H6"/><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/>',"#8fcf7f"],
+  ["pharmacy","Pharmacy",'<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/>',"#f09a9a"],
+  ["pickup","Pick up",'<path d="M3.5 8 12 4l8.5 4v8L12 20l-8.5-4z"/><path d="M3.5 8 12 12l8.5-4M12 12v8"/>',"#86bbea"],
+  ["dropoff","Drop off",'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/>',"#bda2ea"],
+  ["other","Other",'<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',"#e8c06a"]
+];
+let errPlace=(()=>{ try{ const v=localStorage.getItem("moag-err-place"); return PLACES.some(q=>q[0]===v)?v:"groceries"; }catch(e){ return "groceries"; } })();
+function errandsEl(p){
+  if(!Array.isArray(p.errands)) p.errands=[];
+  const E=p.errands, open=E.filter(x=>!x.done).length, dn=E.length-open; let inp;
+  const place=k=>PLACES.find(q=>q[0]===k)||PLACES[4];
+  const ph=()=>"Add to "+place(errPlace)[1].toLowerCase()+"…";
+  const add=()=>{ const t=inp.value.trim(); if(!t){ inp.focus(); return; } E.push({id:"er-"+uid(),text:t,where:errPlace,done:false}); shopFocus="err-add"; commit(); };
+  const pick=k=>{ errPlace=k; try{ localStorage.setItem("moag-err-place",k); }catch(e){}
+    document.querySelectorAll(".erchip").forEach(b=>{ const on=b.getAttribute("data-k")===k; b.classList.toggle("on",on); b.setAttribute("aria-pressed",on?"true":"false"); });
+    if(inp){ inp.placeholder=ph(); inp.focus(); } };
+  const groups=PLACES.map(P=>({P:P,items:E.filter(x=>place(x.where)[0]===P[0])})).filter(g=>g.items.length);
+  const row=x=>h("div",{class:"errow"+(x.done?" done":"")},
+    h("button",{class:"tcheck"+(x.done?" on":""),type:"button","aria-pressed":x.done?"true":"false","aria-label":(x.done?"Mark as not done: ":"Mark as done: ")+(x.text||"errand"),onclick:()=>{ x.done=!x.done; if(x.done) x.doneAt=Date.now(); else delete x.doneAt; commit(); }}),
+    h("span",{class:"ertext",contenteditable:"true",spellcheck:"false",role:"textbox","aria-label":"Errand","data-ph":"write the errand","data-id":x.id,onpaste:plainPaste,
+      oninput:e=>{ if(!e.target.textContent) e.target.innerHTML=""; x.text=e.target.textContent; touch(); },onkeydown:e=>{ if(e.key==="Enter"){ e.preventDefault(); e.target.blur(); } }},x.text),
+    h("button",{class:"edel",type:"button",title:"Remove","aria-label":"Remove "+(x.text||"the errand"),onclick:()=>{ remember(); E.splice(E.indexOf(x),1); commit(); toast("Removed "+(x.text||"the errand"),true); }},"✕"));
+  return h("section",{class:"tlane terr",id:"errands"},
+    h("div",{class:"tlh"},h("h2",null,"Errands"),h("span",{class:"meta"},E.length?(open?open+" to do":"All done"):""),h("span",{class:"gap"}),
+      dn?h("button",{class:"tmini",type:"button",onclick:()=>{ remember(); p.errands=E.filter(x=>!x.done); commit(); toast("Cleared "+dn+" done "+(dn===1?"errand":"errands"),true); }},"Clear done ("+dn+")"):null),
+    h("div",{class:"erbox"},
+      h("div",{class:"eradd"},
+        h("div",{class:"erchips",role:"group","aria-label":"Where"},PLACES.map(P=>h("button",{class:"erchip"+(errPlace===P[0]?" on":""),type:"button","data-k":P[0],"aria-pressed":errPlace===P[0]?"true":"false",style:"--pc:"+P[3],onclick:()=>pick(P[0])},svgEl("",SVG(P[2])),P[1]))),
+        h("div",{class:"erin"},
+          inp=h("input",{type:"text",placeholder:ph(),"aria-label":"New errand","data-col":"err-add",onkeydown:e=>{ if(e.key==="Enter") add(); }}),
+          h("button",{class:"btn",type:"button",onclick:add},"Add"))),
+      groups.length?h("div",{class:"ergrid"},groups.map(g=>h("div",{class:"ergroup",style:"--pc:"+g.P[3]},
+          h("div",{class:"ergh"},svgEl("ergi",SVG(g.P[2])),h("h3",null,g.P[1]),h("span",{class:"ercount"},String(g.items.filter(x=>!x.done).length))),
+          g.items.map(row))))
+        :h("p",{class:"tempty"},"No errands. Add things like groceries to buy or a parcel to pick up.")));
 }
 
 /* ---------- money: open and next projects, as two plain lists ---------- */
@@ -2279,11 +2813,11 @@ function lastSync(){ try{ return JSON.parse(localStorage.getItem(SYNC_KEY)||"nul
 function fmtWhen(t){ const d=new Date(t), o={month:"short",day:"numeric"}; if(d.getFullYear()!==new Date().getFullYear()) o.year="numeric"; return d.toLocaleDateString(undefined,o)+", "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}); }
 function syncText(){ const l=lastSync(); if(!l||!l.t) return gh?"Not synced on this device yet":"Not saved with the button yet"; return (l.k==="sync"?"Last sync ":"Last save ")+fmtWhen(l.t); }
 function drawSyncTime(){
-  const t=syncText(); document.querySelectorAll(".synctime").forEach(el=>{ el.textContent=t; el.classList.remove("bad"); });
+  const t=syncText(); document.querySelectorAll(".synctime").forEach(el=>{ el.textContent=t; el.title=""; el.classList.remove("bad"); });
   const b=$("#syncBtn"); if(b){ const lbl=gh?"Sync now":"Save now"; b.title=lbl+". "+syncText(); b.setAttribute("aria-label",lbl); b.querySelector(".synclbl").textContent=gh?"Sync":"Save"; }
 }
 function markSync(kind){ try{ localStorage.setItem(SYNC_KEY,JSON.stringify({t:Date.now(),k:kind})); }catch(e){} drawSyncTime(); }
-function syncFailed(why){ document.querySelectorAll(".synctime").forEach(el=>{ el.textContent="Sync failed: "+(why||"try again"); el.classList.add("bad"); }); }
+function syncFailed(why){ document.querySelectorAll(".synctime").forEach(el=>{ el.textContent="Not synced yet. Saved on this device."; el.title=why||""; el.classList.add("bad"); }); }
 let manualBusy=false, syncAnimT=0;
 /* the Save button: spins while saving, then a check and a ring when it's saved */
 function syncAnim(kind,big){
@@ -2296,7 +2830,7 @@ function syncAnim(kind,big){
     b.classList.add("ok"); if(big){ b.classList.add("burst"); if(l) l.textContent=word[1]; }
     document.querySelectorAll(".synctime").forEach(el=>{ el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); });
   } else b.classList.add("fail");
-  syncAnimT=setTimeout(()=>{ b.classList.remove("ok","burst","fail"); drawSyncTime(); },kind==="ok"?1900:1000);
+  syncAnimT=setTimeout(()=>{ b.classList.remove("ok","burst","fail"); if(kind==="ok") drawSyncTime(); else if(l) l.textContent=gh?"Sync":"Save"; },kind==="ok"?1900:1000);
 }
 async function syncNow(){
   if(manualBusy) return; manualBusy=true; syncAnim("busy",true);
@@ -2450,7 +2984,7 @@ function migrate25(s){
 }
 /* v0.26: Eat Daily becomes plain lists by section */
 function migrate26(s){
-  if(s.v26) return s; s.v26=1;
+  if(s.v26) return migrate31(s); s.v26=1;
   const ed=s.parts["eat-daily"];
   if(ed&&Array.isArray(ed.nodes)){
     const F=(id,t)=>{ const n=N(t); n.id=id; return n; }, cat={"ed-eggs":"Meals","ed-veg":"Meals","ed-fruit":"Snacks","ed-nuts":"Snacks","ed-yogurt":"Snacks","ed-water":"Drinks"};
@@ -2458,6 +2992,19 @@ function migrate26(s){
     ed.nodes.filter(n=>!(n.children&&n.children.length)).forEach(n=>{ const t=secs.find(x=>x.text===(cat[n.id]||"Meals")), line=N((n.text||"")+(n.amt?" ("+n.amt+")":"")); line.id=n.id; t.children.push(line); });
     ed.nodes=secs.concat(keep); delete ed.today;
   }
+  return migrate31(s);
+}
+/* v0.31: main parts first, then the second parts; Plan Guard becomes More, with Bag Lists; a Perfumes tab; Errands in To-Do */
+function migrate31(s){
+  if(s.v31) return s; s.v31=1;
+  ["secondary","main"].forEach(id=>{ const i=s.groups.findIndex(g=>g.id===id); if(i>0) s.groups.unshift(s.groups.splice(i,1)[0]); });
+  let more=s.groups.find(g=>g.id==="guard"); if(!more){ more={id:"guard",name:"More",parts:[]}; s.groups.push(more); }
+  if(/^(the )?plan guard$/i.test(String(more.name||"").trim())) more.name="More";
+  if(!s.parts["bag-lists"]) s.parts["bag-lists"]={id:"bag-lists",name:"Bag Lists",note:"",checklist:false,special:"bags",nodes:seedBags()};
+  if(!s.groups.some(g=>g.parts.includes("bag-lists"))) more.parts.push("bag-lists");
+  if(!s.parts.perfumes) s.parts.perfumes={id:"perfumes",name:"Perfumes",note:"",checklist:false,special:"perfumes",nodes:[],items:[]};
+  if(!s.groups.some(g=>g.parts.includes("perfumes"))){ const k=s.groups.find(g=>g.id==="kitchen")||more; k.parts.push("perfumes"); }
+  const t=s.parts.todo; if(t&&!Array.isArray(t.errands)) t.errands=[];
   return s;
 }
 
@@ -2515,7 +3062,7 @@ function seasonView(p){
   };
   return h("div",{class:"season",style:"--season:"+S.c},
     tabs,hero,
-    h("div",{class:"seasongrid"},p.nodes.map(catEl)),
+    h("div",{class:"seasongrid"},p.nodes.map(catEl),seasonPerfumes(p)),
     !p.nodes.length&&h("p",{class:"empty"},"No categories yet. Add the first one."),
     h("div",{class:"tools",style:"margin-top:14px"},
       h("button",{class:"addline",type:"button",style:"margin:0",onclick:()=>{ p.nodes.push(N("New category")); commit(); }},"+ add a category"),
@@ -3007,23 +3554,35 @@ async function initDir(){
 
 /* ---------- GitHub sync (offline file): lines only, newest change wins ---------- */
 const GH_KEY="moag-gh", GH_FILE="moag-data.json";
-let gh=null, ghSha=null, ghTimer=0, ghBusy=false, ghAgain=false, ghLast=0, ghPending=false;
+let gh=null, ghSha=null, ghTimer=0, ghBusy=false, ghAgain=false, ghLast=0, ghPending=false, ghRetryT=0;
 try{ if(!(window.claude&&window.claude.use)) gh=JSON.parse(localStorage.getItem(GH_KEY)||"null"); }catch(e){}
 if(gh&&(!gh.repo||!gh.token)) gh=null;
 function ghSay(t,bad){ const el=$("#ghLine"); el.textContent=t||""; el.classList.toggle("due",!!bad); }
 const b64enc=str=>{ const u=new TextEncoder().encode(str); let o=""; for(let i=0;i<u.length;i+=0x8000) o+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000)); return btoa(o); };
 const b64dec=b=>{ const bin=atob(String(b).replace(/\s/g,"")), u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i); return new TextDecoder().decode(u); };
-function ghFetch(method,accept,body){
-  return fetch("https://api.github.com/repos/"+gh.repo+"/contents/"+GH_FILE+(method==="GET"?"?t="+Date.now():""),{method:method,cache:"no-store",
-    headers:{Authorization:"Bearer "+gh.token,Accept:accept||"application/vnd.github+json"},body:body?JSON.stringify(body):undefined});
+const ghWait=ms=>new Promise(r=>setTimeout(r,ms));
+async function ghFetch(method,accept,body){
+  const url="https://api.github.com/repos/"+gh.repo+"/contents/"+GH_FILE; let last=null;
+  for(let i=0;i<3;i++){
+    if(i){ if(navigator.onLine===false) break; await ghWait(i===1?1500:4000); }
+    try{
+      const r=await fetch(url+(method==="GET"?"?t="+Date.now():""),{method:method,cache:"no-store",
+        headers:{Authorization:"Bearer "+gh.token,Accept:accept||"application/vnd.github+json"},body:body?JSON.stringify(body):undefined});
+      if(r.status<500) return r;
+      last=r;
+    }catch(e){ last=e; }
+  }
+  if(last&&typeof last.status==="number") return last;
+  throw last||new Error("offline");
 }
+async function ghErr(r){ let m=""; try{ const j=await r.json(); m=j&&j.message?String(j.message):""; }catch(e){} return {status:r.status,msg:m}; }
 async function ghRead(){
   const r=await ghFetch("GET");
   if(r.status===404) return {missing:true};
-  if(!r.ok) throw {status:r.status};
+  if(!r.ok) throw await ghErr(r);
   const j=await r.json();
   let text=j.content?b64dec(j.content):"";
-  if(!text){ const r2=await ghFetch("GET","application/vnd.github.raw+json"); if(!r2.ok) throw {status:r2.status}; text=await r2.text(); }
+  if(!text){ const r2=await ghFetch("GET","application/vnd.github.raw+json"); if(!r2.ok) throw await ghErr(r2); text=await r2.text(); }
   let st=null; try{ st=JSON.parse(text); }catch(e){}
   return {sha:j.sha,state:st&&st.parts&&st.groups?st:null};
 }
@@ -3032,7 +3591,7 @@ async function ghWrite(){
   if(ghSha) body.sha=ghSha;
   const r=await ghFetch("PUT",null,body);
   if(r.status===409||r.status===422) return "conflict";
-  if(!r.ok) throw {status:r.status};
+  if(!r.ok) throw await ghErr(r);
   const j=await r.json(); ghSha=j&&j.content?j.content.sha:null; return "ok";
 }
 function ghWhy(e){
@@ -3040,7 +3599,9 @@ function ghWhy(e){
   if(c===401) return "GitHub did not accept the token. Check it, or make a new one.";
   if(c===403) return "GitHub refused. The token needs Contents: Read and write on this repository.";
   if(c===404) return "Repository not found, or the token has no access to it.";
-  if(c) return "GitHub answered with error "+c+".";
+  if(c>=500) return "GitHub is having trouble on its side right now (error "+c+"). Your changes are safe on this device, and MOAG will try again by itself.";
+  if(c===429) return "GitHub says there were too many saves at once. MOAG will try again in a minute.";
+  if(c) return "GitHub answered with error "+c+(e.msg?": "+e.msg:"")+".";
   return "No connection to GitHub. It will try again.";
 }
 /* three-way merge: base = what both sides last agreed on, a = this device, b = GitHub */
@@ -3113,7 +3674,9 @@ async function ghSync(){
     }
     ghLast=Date.now(); markSync("sync");
     ghSay("Synced with GitHub at "+new Date().toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}));
-  }catch(e){ out={ok:false,why:ghWhy(e)}; ghSay("GitHub sync: "+out.why,true); syncFailed(out.why); }
+  }catch(e){ out={ok:false,why:ghWhy(e)}; ghSay("GitHub sync: "+out.why,true); syncFailed(out.why);
+    if(!(e&&e.status)||e.status>=500||e.status===429){ clearTimeout(ghRetryT); ghRetryT=setTimeout(()=>{ if(gh&&!ghBusy) ghSync(); },45000); } }
+  if(out.ok) clearTimeout(ghRetryT);
   ghBusy=false; syncAnim(out.ok?"ok":"fail",manualBusy);
   if(ghAgain||ghPending){ ghAgain=false; ghQueue(); }
   return out;
